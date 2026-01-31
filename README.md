@@ -1,73 +1,51 @@
-# React + TypeScript + Vite
+# 📔 Mood Diary (React + TypeScript)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Это интерактивный дневник настроения, созданный для практики React-хуков, работы с типизированными данными и гибкой версткой на Flexbox. 🚀
 
-Currently, two official plugins are available:
+## ✨ Особенности
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🎭 Выбор настроения: Быстрая оценка дня с помощью эмодзи-селектора.<br> 
+📊 Живая статистика: Автоматический расчет количества «счастливых», «нейтральных» и «грустных» записей в реальном времени.<br>
+🕒 Таймстампы: Каждая запись автоматически получает дату и время создания.<br>
+🗑️ Управление списком: Возможность добавлять новые мысли и удалять неактуальные записи.<br>
+📱 Flexbox Layout: Полностью адаптивная верстка — все элементы управления и карточки выровнены с помощью современных CSS-свойств.<br>
+🛡️ Strong Typing: Полная типизация стейта, пропсов и объектов записей на TypeScript.<br>
+⚡ Динамический заголовок: Использование useEffect для обновления заголовка вкладки браузера (количество записей).<br>
 
-## React Compiler
+## 🚀 Технологии
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React 18/19 (Functional Components, Hooks)<br>
+TypeScript (Interfaces, Types)<br>
+CSS Flexbox (Alignment, Spacing, Layouts)<br>
+Vite (Быстрый бандлер)<br>
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+***
+## 📦 Как запустить проект?<br>
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. Клонируйте репозиторий:
+```bash
+git clone https://github.com
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+2. Установите зависимости:
+```bash
+npm install
 ```
+
+3. Запустите проект:
+```bash
+npm run dev
+```
+
+
+## 🧠 Чему я научилась
+- Flexbox Mastery: Научилась идеально центрировать элементы, создавать адаптивные сетки и управлять пространством через gap и flex-grow.
+- React State Management: Работа с массивами объектов в useState, фильтрация данных и обновление стейта без мутаций.
+- Hooks Deep Dive: Понимание жизненного цикла компонента через useEffect для манипуляций с DOM.
+- TS Architecture: Описание моделей данных (Entry, Mood) для предотвращения ошибок на этапе разработки.
+- Component Architecture: Разделение логики на переиспользуемые компоненты (MoodSelector, EntryCard, Statistics).
+
+***
+
+### Сделано с ❤️ и вниманием к каждому пикселю!
